@@ -1,0 +1,14 @@
+<mujoco model="unitree_synthetic_min">
+  <worldbody>
+    <body name="pelvis" pos="0 0 0.8">
+      <inertial mass="6.0"/>
+      <body name="torso" pos="0 0 0.1">
+        <inertial mass="8.0"/>
+        <joint name="waist_yaw_joint" axis="0 0 1" range="-1.57 1.57"/>
+        <joint name="left_wrist_pitch_joint" axis="0 1 0" range="-1.20 1.20"/>
+        <joint name="left_ankle_pitch_joint" axis="0 1 0" range="-0.87 0.52"/>
+        <site name="mid360_joint" pos="0.0002835 0.00003 0.40618"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>
