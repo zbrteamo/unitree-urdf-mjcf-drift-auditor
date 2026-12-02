@@ -60,6 +60,10 @@ python3 scripts/audit_urdf_mjcf_drift.py \
 
 - **Download Verified `v1.0.0` Release Assets (Fixtures, Checklist & Real Test Output)**: <https://github.com/zbrteamo/unitree-urdf-mjcf-drift-auditor/releases/tag/v1.0.0>
 
+- **Full Wave-8 Engineering Guide (Unitree URDF vs. MuJoCo MJCF Sim-to-Real Drift Audit)**: <https://www.lllrobots.com/en/insights/unitree-urdf-mujoco-mjcf-sim2real-drift-audit-guide.html?utm_source=github&utm_medium=repo&utm_campaign=unitree-urdf-mjcf-drift-auditor>
+
+- **4-Step Read-Only Pre-Deploy Checklist Gist**: <https://gist.github.com/zbrteamo/f482092c93209bfb6e242e80c4af702f>
+
 - **Explore GUMA Motion Studio (7-Mode Performance Console)**: <https://www.lllrobots.com/en/motion-studio.html?utm_source=github&utm_medium=repo&utm_campaign=unitree-urdf-mjcf-drift-auditor>
 
 - **Launch GUMA Robots Studio Zero-Login 3D Virtual Sandbox**: <https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=repo&utm_campaign=unitree-urdf-mjcf-drift-auditor>
