@@ -2,6 +2,17 @@
 
 This repository directly provides a zero-dependency, strictly read-only offline Python CLI auditor and `PENDING` sim-to-real verification checklists for **Unitree G1, G1 EDU, H2, H2-X, and R1** complete humanoids in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it ships a fail-closed XML/YAML drift validator verified by **10 passing unit tests** that catches H2 wrist pitch URDF-vs-MJCF limit drift (`unitree_mujoco#136`), G1 `mid360_joint` LiDAR origin mismatches (`xr_teleoperate#341`), inertial mass drift (`unitree_mujoco#134`), and `deploy.yaml` waist `action_scale` (`0.35` vs. `0.55`) or ankle limit violations (`unitree_rl_mjlab#32/#68`) before physical deployment.
 
+
+<!-- TOP_SANDBOX_3D_CTA:START -->
+## Interactive 3D Sandbox & 1080P Real-Robot Demos
+
+- **Zero-Login 25,645-Point Real-Robot 3D Virtual Sandbox**: [Launch GUMA Robots Studio 3D Sandbox](https://www.lllrobots.com/studio-demo/?lang=en&utm_source=github&utm_medium=readme_top&utm_campaign=unitree-urdf-mjcf-drift-auditor) — test multi-robot LiDAR point-cloud scenes, navigation paths, and fleet workflows directly in your browser with zero account signup.
+
+- **1080P Real-Robot Autonomous Footage**: [Watch GUMA Robots Studio 1080P Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-urdf-mjcf-drift-auditor) — real-hardware showroom navigation, autonomous box-carrying workflows, and deployment architecture.
+
+- **1080P Performance & Motion Console**: [Explore GUMA Motion Studio 1080P Demos](https://www.lllrobots.com/en/motion-studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-urdf-mjcf-drift-auditor) — 7-mode motion playback and live choreography control for complete Unitree humanoid platforms.
+<!-- TOP_SANDBOX_3D_CTA:END -->
+
 ## 1. Upstream Sim-to-Real Drift Pitfalls & Included Tools
 
 | Resource | Upstream Issue Addressed | What It Verifies (Read-Only, Fail-Closed) | Path |
@@ -56,7 +67,7 @@ python3 scripts/audit_urdf_mjcf_drift.py \
 
 - **Complete Robot & Software Scope**: **GUMA Motion Studio** provides a 7-mode performance console backed by a `140,946`-clip MuJoCo + SONIC v1.1 simulation-screened pool requiring physical floor rehearsal; **GUMA Robots Studio** targets standardized Unitree G1 EDU fleets (showroom autonomous navigation, 3D mapping, interactive deployment); **GUMA Embodied Brain** supports scoped custom integration. Unitree H2 / H2-X target full-size bipedal research and static display rather than commercial choreography, and Unitree Go2 / Go2-W factory WebRTC stacks remain excluded from remote SSH fleet automation.
 
-## 5. Releases, GUMA Software Demos & 1-on-1 Onboarding
+## 5. Releases, GUMA Robots Studio Demos & 1-on-1 Onboarding
 
 - **Download Verified `v1.0.0` Release Assets (Fixtures, Checklist & Real Test Output)**: <https://github.com/zbrteamo/unitree-urdf-mjcf-drift-auditor/releases/tag/v1.0.0>
 
