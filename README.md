@@ -2,6 +2,15 @@
 
 This repository directly provides a zero-dependency, strictly read-only offline Python CLI auditor and `PENDING` sim-to-real verification checklists for **Unitree G1, G1 EDU, H2, H2-X, and R1** complete humanoids in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it ships a fail-closed XML/YAML drift validator verified by **10 passing unit tests** that catches H2 wrist pitch URDF-vs-MJCF limit drift (`unitree_mujoco#136`), G1 `mid360_joint` LiDAR origin mismatches (`xr_teleoperate#341`), inertial mass drift (`unitree_mujoco#134`), and `deploy.yaml` waist `action_scale` (`0.35` vs. `0.55`) or ankle limit violations (`unitree_rl_mjlab#32/#68`) before physical deployment.
 
+<!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:START -->
+> **Official Ecosystem Hub — GUMA Robots Open-Source Matrix (`Apache-2.0`)**
+>
+> Looking for our full production open-source stack for **Unitree G1 / G1+ / G1 EDU, R1, H2 / H2-X, Go2 EDU, As2 & B2** whole robots (Quest 3 + SONIC whole-body teleop, 9-layer semantic SLAM mapping, motion retargeting, box-carrying benchmarks, and SDK2/ROS 2 tooling)?
+>
+> - **GitHub Organization (7+ Open-Source Toolkits)**: [github.com/guma-robots](https://github.com/guma-robots)
+> - **Open-Source Hub, 3D Sandbox & Engineering Guides**: [www.lllrobots.com/en/opensource-hub.html](https://www.lllrobots.com/en/opensource-hub.html?utm_source=github&utm_medium=readme_banner&utm_campaign=unitree-urdf-mjcf-drift-auditor)
+> - **Commercial Fleet & Performance Consoles**: `GUMA Robots Studio` (autonomous navigation, mapping & RAG voice AI) and `GUMA Motion Studio` (multi-robot safety-gated choreography)
+<!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:END -->
 
 <!-- TOP_SANDBOX_3D_CTA:START -->
 ## Interactive 3D Sandbox & 1080P Real-Robot Demos
