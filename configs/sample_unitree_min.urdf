@@ -1,0 +1,16 @@
+<robot name="unitree_synthetic_min">
+  <link name="pelvis"><inertial><mass value="6.0"/></inertial></link>
+  <link name="torso"><inertial><mass value="8.0"/></inertial></link>
+  <joint name="waist_yaw_joint" type="revolute">
+    <axis xyz="0 0 1"/><limit lower="-1.57" upper="1.57"/>
+  </joint>
+  <joint name="left_wrist_pitch_joint" type="revolute">
+    <axis xyz="0 1 0"/><limit lower="-1.20" upper="1.20"/>
+  </joint>
+  <joint name="left_ankle_pitch_joint" type="revolute">
+    <axis xyz="0 1 0"/><limit lower="-0.87" upper="0.52"/>
+  </joint>
+  <joint name="mid360_joint" type="fixed">
+    <origin xyz="0.0002835 0.00003 0.40618" rpy="0 0 0"/>
+  </joint>
+</robot>
